@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Spoutchat webapp",
+    "imageSrc": "projects/project.png",
+    "description": "A fully functional dynamic and responsive social media webapp using MERN stack",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/ajay123679/Social-media-webapp-Spoutchat-"
+  },
+  {
+    "title": "Click N Pay",
+    "imageSrc": "projects/project.png",
+    "description": "A fully Functional Ecommerce webapp in whixh user can buy and sell Products.",
+    "skills": ["React", "Express", "Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/ajay123679/Click-N-Pay-Website-E-Commerce-Website-"
+  },
+  {
+    "title": "Weather Webapp",
+    "imageSrc": "projects/project.png",
+    "description": "A decent Weather webapp using ReactJS in which user see weather of any city.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/ajay123679/react-weather-webapp"
+  }
+]
